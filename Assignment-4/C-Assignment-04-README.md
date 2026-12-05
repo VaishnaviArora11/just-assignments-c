@@ -264,3 +264,24 @@ Implement a solution to display:
             **   
             *
 
+# Q59. Rectangular Block
+A textile design software prints rectangular block patterns. 
+Implement a solution to display: 
+            ******   
+            ******   
+            ******   
+            ******   
+            ******   
+            ******
+            
+# Q60. CAD Frame
+A CAD tool generates rectangular hollow frames. 
+Implement a solution to display: 
+             ********                 
+            *        *   
+            *        *       
+            *        *          
+            *        *         
+            *        *             
+            *        *    
+             ********
