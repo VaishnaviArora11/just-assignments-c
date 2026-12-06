@@ -1,14 +1,14 @@
 //                                                        Question 63: Pyramid Staircase
 
-// An architecture visualization shows staircases in inverted pyramid style. Implement a solution to print 
-// inverted hollow pyramid using stars. 
-//  *************
-//  *           *
-//   *         *
-//    *       *
-//     *     *
-//      *   *
-//        *
+// An architecture visualization shows staircases in inverted pyramid style.
+// Implement a solution to print inverted hollow pyramid using stars. 
+// *************
+// *           *
+//  *         *
+//   *       *
+//    *     *
+//     *   *
+//       *
 
 
 
