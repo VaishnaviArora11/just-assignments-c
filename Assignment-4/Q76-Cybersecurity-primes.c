@@ -23,7 +23,7 @@ int main(){
         if(count > 0){
             printf("Its not a prime!");
         } else {
-            printf("Its a prime");
+            printf("Its a prime!");
         }
     }
 }    
