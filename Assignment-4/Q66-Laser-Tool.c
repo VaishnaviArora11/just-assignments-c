@@ -2,7 +2,15 @@
 
 // A laser cutting tool cuts metal sheets in a sandglass pattern. 
 // Implement a solution to print:
-
+// *****
+//  ****
+//   ***
+//    **
+//     *
+//    **
+//   ***
+//  ****
+// *****
 
 
 #include <stdio.h>
