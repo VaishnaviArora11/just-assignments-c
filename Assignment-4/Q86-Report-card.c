@@ -12,7 +12,7 @@ float salary(float money);
 int main(){
     int marks[5];
     int n, total = 0, percentage;
-    for (int i = 1; i <= 4; i++){
+    for (int i = 0; i <= 4; i++){
         scanf("%d", &n);
         marks[i] = n;
         total += n;
