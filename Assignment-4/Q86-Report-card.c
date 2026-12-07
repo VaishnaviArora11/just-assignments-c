@@ -17,5 +17,5 @@ int main(){
         marks[i] = n;
         total += n;
     }
-    printf("Total is : %d\n Percentage is : %d", total, total / 5);
+    printf("Total is : %d\nPercentage is : %d", total, total / 5);
 }
