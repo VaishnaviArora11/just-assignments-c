@@ -1,4 +1,4 @@
-//                                                                    Question 94. Flashing Announcements
+//                                                                    Question 94 : Flashing Announcements
 
 // A digital noticeboard flashes announcements multiple times. 
 // Implement a solution to display a name 5 times.
