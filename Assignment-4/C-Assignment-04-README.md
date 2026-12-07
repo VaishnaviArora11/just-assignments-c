@@ -285,3 +285,240 @@ Implement a solution to display:
             *        *             
             *        *    
              ********
+
+# Q61. Diamond Jewelry
+A jewelry design tool generates hollow diamond outlines for patterns. \
+Implement a solution to display a hollow diamond pattern of *. 
+            *     
+           * *    
+          *   *   
+         *     *  
+        *       * 
+         *     *  
+          *   *   
+           * *    
+            * 
+
+# Q62. Triangle Plate Cutter
+A mechanical workshop tool cuts triangular plates with empty centers. 
+Implement a solution to display hollow right triangle using stars. 
+            * 
+            * *      
+            *   *       
+            *     *  
+            * * * * * 
+
+# Q63. Pyramid Staircase
+An architecture visualization shows staircases in inverted pyramid style. 
+Implement a solution to print inverted hollow pyramid using stars. 
+            *************
+            *           *
+             *         *
+              *       *
+               *     *
+                *   *
+                  *
+
+# Q64. Festive Bulbs
+A festive lighting board displays a hill-shaped arrangement of bulbs. 
+Implement a solution to print: 
+            *   
+            ***   
+            *****   
+            *******   
+            *********
+
+# Q65. Diamond Light
+A cultural fest decoration app generates diamond-shaped light patterns. 
+Implement a solution to display: 
+            *   
+            ***   
+            *****   
+            *******   
+            *********   
+            *******   
+            *****   
+            ***   
+            *
+
+# Q66. Sandglass Tool
+A laser cutting tool cuts metal sheets in a sandglass pattern. 
+Implement a solution to print: 
+             *****
+              ****
+               ***
+                **
+                 *
+                **
+               ***
+              ****
+             *****  
+
+# Q67. Butterfly Fireworks
+A fireworks display system arranges sparks in butterfly style. 
+Implement a solution to display a butterfly star pattern.
+                    *        *
+                    **      **
+                    ***    ***
+                    ****  ****
+                    **********
+                    **********
+                    ****  ****
+                    ***    ***
+                    **      **
+                    *        *
+
+# Q68. Red Cross Symbol
+A medical software shows a red-cross symbol on emergency screens. 
+Implement a solution to print a plus symbol using +. 
+                        +  
+                        +  
+                        +  
+                     +++++++  
+                        +  
+                        +  
+                        +  
+
+# Q69. Typing Pyramid
+A typing practice app displays the alphabets in pyramid form. 
+Implement a solution to display: 
+                    A   
+                    AB   
+                    ABC   
+                    ABCD   
+                    ABCDE
+
+# Q70. Calculator Sqrt
+A calculator app re-prompts if user enters invalid input. 
+Implement a solution to compute square root of a number. If negative, re-enter until valid. 
+
+# Q71. Faulty Production
+A production line halts after 4 faulty items are found. 
+Implement a solution to display numbers 1–4 using break statement.
+
+# Q72. Ignore the Faults
+A sensor ignores faulty readings and continues monitoring. 
+Implement a solution to demonstrate continue statement.
+Whats considered faulty: Multiples of 3
+
+# Q73. Wrong Credentials
+A billing software closes immediately if wrong credentials are entered. 
+Implement a solution demonstrating use of exit() function.
+
+# Q74. Reverse Barcode
+A barcode scanner reverses digits for verification. 
+Implement a solution to compute mirror image 
+(e.g. 1234 → 4321).
+
+# Q75. Palindrome Checker
+A data integrity system checks whether values remain unchanged when reversed. 
+Implement a solution to check if a number is palindrome. 
+
+# Q76. Cybersecurity Primes
+A cybersecurity algorithm verifies prime-based encryption keys. 
+Implement a solution to check whether a number is prime. 
+
+# Q77. Scientific Calculator
+A scientific calculator lets users choose operations. 
+Implement a solution to compute square, square root, cube based on user’s choice. 
+Exit when user opts. 
+
+# Q78. Multiplication Table
+An e-learning app generates multiplication tables for practice. 
+Implement a solution to generate table of any integer. 
+
+# Q79. Security System
+A security system generates list of prime keys within given range. 
+Implement a solution to display all prime numbers between two limits.
+
+# Q80. Transaction ID
+A payment gateway system reverses transaction IDs for checksum verification.
+Implement a solution to compute mirror image of a number (e.g., 1234 → 4321).
+
+# Q81. Data Verification
+A data validation system ensures IDs remain the same when reversed (e.g., 1221). 
+Implement a solution to check whether a number is palindrome.
+
+# Q82. Cryptography Prime
+A cryptography module verifies whether a number is prime to generate encryption keys. 
+Implement a solution to check whether a number is prime. (Already Solved)
+
+# Q83. Scientific Calculator
+A scientific calculator app allows users to compute multiple operations until they quit. 
+Implement a solution to compute square, square root, cube of a number based on user’s choice. 
+Program exits on user’s quit input. (Already Solved)
+
+# Q84. Multiplication Table
+A classroom learning app generates multiplication tables on demand. 
+Implement a solution to display the multiplication table of any given integer. (Already Solved)
+
+# Q85. Encryption Key
+A network security system generates prime numbers in a range for encryption key pools. 
+Implement a solution to find all prime numbers within a given range. (Already Solved)
+
+-----------------------------------------------------------------------------------------------------
+#                                   Section C – Arrays 
+-----------------------------------------------------------------------------------------------------
+
+# Q86. Report Card
+The school report card system stores subject marks for each student. 
+Implement a solution to accept marks in 5 subjects, compute the total and percentage, and display the result. 
+
+# Q87. Price List
+A supermarket software maintains item price lists. 
+Implement a solution to store the prices of 10 items in an array and display the maximum price.
+
+# Q88. Even and Odd Sums
+A data processing system classifies even and odd inputs separately. 
+Implement a solution to store 5 elements in an array, compute sum of all even and sum of all odd numbers.
+
+# Q89. Minimum Temperature
+A weather monitoring app records 30-day temperature logs. 
+Implement a solution to store daily temperatures in an array and display the minimum temperature for the month. 
+
+# Q90. Payroll salary Record
+A payroll system maintains employee salary records. 
+Implement a solution to accept salary of 10 employees in an array, compute total salary and average salary, then display the result.
+
+# Q91. Divisibility for QC
+A manufacturing QC system checks defect codes divisible by both 3 and 5. 
+Implement a solution to store 5 elements in an array 
+Count how many numbers are divisible by 3 and 5. 
+
+# Q92. Highest Stocks
+A stock market app tracks first and second highest stock values. 
+Implement a solution to find the largest and second largest number in an array of size 5.
+
+-----------------------------------------------------------------------------------------------------
+#                                   Section D – Strings 
+-----------------------------------------------------------------------------------------------------
+
+# Q93. Chatbot Greeting
+A chatbot greets the user personally. 
+Implement a solution to display a name with a “Hello” message. 
+
+# Q94. Flashing Announcements
+A digital noticeboard flashes announcements multiple times. 
+Implement a solution to display a name 5 times.
+
+# Q95. Document Editor
+A document editor counts characters in a word. 
+Implement a solution to display the length of a string.
+
+# Q96. Lowercase Converter
+A form validation tool converts text to lowercase. 
+Implement a solution to display a string in lowercase. 
+
+# Q97. Uppercase Converter
+A database standardization system stores all names in uppercase. 
+Implement a solution to display a string in uppercase. 
+
+# Q98. Salting
+A password masking system reverses input for verification without using built-in functions. 
+Implement a solution to display a string in reverse order.
+
+# Q99. Duplicate Filenames
+A file system duplicates filenames before editing. 
+Implement a solution to copy a string into another. 
+
+
