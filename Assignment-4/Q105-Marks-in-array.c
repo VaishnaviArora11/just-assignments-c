@@ -18,6 +18,6 @@ int main(){
             scanf("%d", &marks[i][j]);
         }
     }
-    printf("%d", marks[0][1]);
+    printf("%d\n", marks[0][1]);
     printf("%d", marks[2][4]);
 }
